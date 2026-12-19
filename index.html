@@ -11,9 +11,9 @@
 <style>
 /* ===== THEMES: change colors here, or add a new [data-theme=name] block ===== */
 :root{--head:"Unbounded","Arial Rounded MT Bold",system-ui,sans-serif;--body:"DM Sans",system-ui,sans-serif}
-[data-theme=morning]{--bg:#34230d;--line:#9a731e;--ink:#efd38c;--dim:#ffeac4;--accent:#a4af80;--accent-ink:#1a1400}
-[data-theme=sunset]{--bg:#372d64;--line:#533576;--ink:#c56b20;--dim:#9e4ea2;--accent:#a75757;--accent-ink:#ffffff}
-[data-theme=midnight]{--bg:#14122b;--line:#170b83;--ink:#3a2976;--dim:#3d395f;--accent:#852a55;--accent-ink:#2a0a1b}
+[data-theme=Banana]{--bg:#34230d;--line:#9a731e;--ink:#efd38c;--dim:#ffeac4;--accent:#a4af80;--accent-ink:#1a1400}
+[data-theme=Pumpkin]{--bg:#0e0827;--line:#110b38;--ink:#c56b20;--dim:#9e4ea2;--accent:#a75757;--accent-ink:#ffffff}
+[data-theme=midnight]{--bg:#0d0f30;--line:#120621;--ink:#433a65;--dim:#32163e;--accent:#1e2c50;--accent-ink:#2a0a1b}
 
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background-color:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body);
@@ -76,7 +76,7 @@ footer{margin-top:3rem;color:var(--dim);font-size:.9rem}
 </div>
 
 <script>
-const themes=['morning','sunset','midnight'],root=document.documentElement,btn=document.getElementById('theme');
+const themes=['Banana','Pumpkin','midnight'],root=document.documentElement,btn=document.getElementById('theme');
 function apply(n){if(!themes.includes(n))n=themes[0];root.dataset.theme=n;btn.textContent='Theme: '+n;try{localStorage.setItem('theme',n)}catch(e){}}
 let saved=null;try{saved=localStorage.getItem('theme')}catch(e){}
 apply(saved||'blueprint');
