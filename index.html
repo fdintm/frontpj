@@ -76,7 +76,7 @@ footer{margin-top:3rem;color:var(--dim);font-size:.9rem}
 </div>
 
 <script>
-const themes=['blueprint','white','purple'],root=document.documentElement,btn=document.getElementById('theme');
+const themes=['morning','sunset','midnight'],root=document.documentElement,btn=document.getElementById('theme');
 function apply(n){if(!themes.includes(n))n=themes[0];root.dataset.theme=n;btn.textContent='Theme: '+n;try{localStorage.setItem('theme',n)}catch(e){}}
 let saved=null;try{saved=localStorage.getItem('theme')}catch(e){}
 apply(saved||'blueprint');
